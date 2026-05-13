@@ -1,0 +1,190 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: #e7f6fb;   
+  color: hsl(196, 50%, 9%);   
+}         
+
+
+hr {
+  border: none;
+  border-top: 1px solid #c7dfe7;
+  margin: 0;
+}
+
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 2.5rem;   /* ← fixed size instead of 6% */
+  
+  background-color: #0b1b21;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #e7f6fb;
+  letter-spacing: 1px;
+}
+
+.navigation ul {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+  padding: 0;
+  margin: 0;
+}
+
+.navigation a {
+  position: relative;
+  text-decoration: none;
+  color: #c8e6f0;
+  font-size: 0.98rem;
+  padding-bottom: 4px;
+  transition: 0.25s ease;
+}
+
+.navigation a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  transition: width 0.25s ease;
+}
+
+.navigation a:hover {
+  color: #ffffff;
+}
+
+.navigation a:hover::after {
+  width: 100%;
+}
+
+.navigation a.active {
+  color: #ffffff;
+}
+
+.navigation a.active::after {
+  width: 100%;
+}
+
+
+
+/* page wrapp */
+
+.tips-wrapper {
+  max-width: 1100px;
+  margin: 40px auto 60px;
+  padding: 0 16px;
+}
+
+.tips-hero h1 {
+  font-size: 2.2rem;
+  color: #0b1b21;
+}
+
+.tips-intro {
+  max-width: 650px;
+  line-height: 1.7;
+  color: #24515f;
+  font-size: 0.98rem;
+}
+
+
+
+
+.tips-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+
+
+.tip-card {
+  background: #0f2a34;
+  border-radius: 16px;
+  padding: 18px 20px;
+  border: 1.5px solid #4fb0c8;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  line-height: 1.6;
+
+  opacity: 0;
+  transform: translateY(25px);
+  animation: fadeUpTips 0.7s ease forwards;
+}
+
+.tip-card:nth-child(1) { animation-delay: 0.05s; }
+.tip-card:nth-child(2) { animation-delay: 0.12s; }
+.tip-card:nth-child(3) { animation-delay: 0.18s; }
+.tip-card:nth-child(4) { animation-delay: 0.24s; }
+.tip-card:nth-child(5) { animation-delay: 0.30s; }
+.tip-card:nth-child(6) { animation-delay: 0.36s; }
+
+.tip-card h2 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tip-card h2 i {
+  color: #4fb0c8;
+  font-size: 1.4rem;
+}
+
+.tip-card p {
+  font-size: 0.95rem;
+  color: #d4edf7;
+  margin-bottom: 8px;
+}
+
+.tip-card li {
+  font-size: 0.9rem;
+  color: #cfe9f4;
+}
+
+
+
+.tip-card:hover {
+  transform: translateY(10px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.45);
+}
+
+
+
+@keyframes fadeUpTips {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+@media (max-width: 600px) {
+  .tips-hero h1 {
+    font-size: 1.8rem;
+  }
+}

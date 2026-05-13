@@ -1,0 +1,75 @@
+body {
+  background: #f2f6f7;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #0b1b21;
+}
+
+/* MAIN GRID LAYOUT */
+.timeline {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* CARD STYLE */
+.timeline-box {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #d8e3e8;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.content h2 {
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.content p {
+  font-size: 0.92rem;
+  color: #1c4a55;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+/* IMAGE — BIG + CLEAR FOR VIEWING */
+.content img {
+  width: 100%;              
+  max-width: 420px;         
+  display: block;
+  margin: 14px auto;
+
+  border-radius: 14px;
+  border: 1px solid #cbd8dd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+
+  object-fit: cover;
+}
+
+
+.user-note {
+  text-align: center;
+  font-weight: 600;
+  color: #0f6173;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVE — ONE COLUMN */
+@media (max-width: 900px) {
+  .timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+}

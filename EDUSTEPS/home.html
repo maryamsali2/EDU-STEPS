@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+    
+    <link rel="stylesheet" href="./css/home.css">
+    
+</head>
+<body>
+    
+<header>
+  <div class="logo">EduSteps</div>
+
+  <nav class="navigation">
+    <ul>
+     
+<li><a href="home.html" class="active">Home</a></li>
+      <li><a href="totours.html" >  Teachers</a></li>
+      <li><a href="showB.html" >Show Bookings</a></li>
+      <li><a href="tips.html" >Study Tips</a></li>
+      <li><a href="making-of.html">Making of</a></li>
+      <li><a href="ourStory.html">Our Story</a></li>
+    </ul>
+  </nav>
+
+  <div class="nav-right">
+    <button id="openSignin">Sign Up</button>
+    <button id="openLogin">Login</button>
+    <button id="logoutBtn" style="display:none;">Logout</button>
+
+  </div>
+</header>
+
+
+
+
+
+
+
+
+<!-- SIGN UP POPUP -->
+<div id="signinOverlay" class="overlay">
+  <div class="card">
+    <button class="closeBtn" data-close="signinOverlay">×</button>
+
+    <h2>Sign Up</h2>
+    <form id="signInForm">
+      <input type="text" id="firstName" placeholder="First Name" required>
+      <input type="text" id="lastName" placeholder="Last Name" required>
+      <input type="tel" id="mobile" placeholder="Mobile (XXXX XXXX)" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+</div>
+
+<!-- LOGIN POPUP -->
+<div id="loginOverlay" class="overlay">
+  <div class="card">
+    <button class="closeBtn" data-close="loginOverlay">x</button>
+
+    <h2>Login</h2>
+
+    <form id="loginForm">
+      <input type="email" id="loginEmail" placeholder="Enter Your Email" required>
+      <button type="submit">Login</button>
+    </form>
+
+  </div>
+</div>
+
+
+
+<section class="showcase">
+  <div class="showcase-text">
+    <h1 class="name">Welcome to EduSteps</h1>
+    <p class="title">
+      A learning platform that supports students from primary school to university,
+      guiding them step-by-step to find the most suitable and trusted teachers.
+    </p>
+  </div>
+
+  <img
+    src="./img/teachers photo.jpg"
+    alt="Student learning from a teacher online"
+    class="showcase-img"
+  >
+</section>
+
+
+<section class="overview-section">
+  
+
+  <div class="overview-grid">
+    <!-- Our Services -->
+    <article class="overview-card">
+      <h3>Our Services</h3>
+      <p>
+        We provide a clear place where students and parents can explore different teachers,
+        see the subjects they teach, their grade levels, and basic information about each one.
+        This makes it easier to choose a teacher for school support, private lessons, or extra practice at home.
+      </p>
+    </article>
+
+    <!-- How We Help You -->
+    <article class="overview-card">
+      <h3>How We Help You</h3>
+      <p>
+        Instead of searching in many different places, our website collects the important details in one page.
+        Users can quickly compare teachers and find someone who matches the student’s needs and learning style,
+        saving both time and effort for families.
+      </p>
+    </article>
+
+    <!-- How to Use the Website -->
+    <article class="overview-card">
+      <h3>How to Use the Website</h3>
+      <p>
+        First, the user browses or searches for teachers by subject or level.
+        Then they can click <strong>“Book your session”</strong> on a teacher to open the booking page.
+        On the booking page, the user chooses a subject from the dropdown and sees the available times
+        in the schedule table. Users can explore teachers without logging in, but they cannot confirm a booking
+        unless they are logged in.
+      </p>
+    </article>
+
+  
+  </div>
+</section>
+
+
+
+<section id="stats" class="stats-section">
+
+  <div class="stat-box">
+    <div class="circle">
+      <svg>
+        <circle cx="80" cy="80" r="70"></circle>
+        <circle class="progress" cx="80" cy="80" r="70"></circle>
+      </svg>
+      <div class="number" data-target="500">0</div>
+    </div>
+    <p>STUDENT NUMBER</p>
+  </div>
+
+
+  <div class="stat-box">
+    <div class="circle">
+      <svg>
+        <circle cx="80" cy="80" r="70"></circle>
+        <circle class="progress" cx="80" cy="80" r="70"></circle>
+      </svg>
+      <div class="number" data-target="92">0</div>
+    </div>
+    <p>Teachers</p>
+  </div>
+
+
+  <div class="stat-box">
+    <div class="circle">
+      <svg>
+        <circle cx="80" cy="80" r="70"></circle>
+        <circle class="progress" cx="80" cy="80" r="70"></circle>
+      </svg>
+      <div class="number" data-target="64">0</div>
+    </div>
+    <p>SUBJECTS</p>
+  </div>
+
+</section>
+
+
+
+<!-- ending -->
+<section class="join-us">
+  <div class="join-container">
+
+    <h2>Join Us</h2>
+    <p class="join-desc">
+      If you would like to join our team as a tutor, please contact us.
+    </p>
+
+    <p class="contact-number"><strong>Contact Number:</strong> +973 3819 6999</p>
+
+    <p class="note">
+      *Some contact numbers displayed on this website are for demonstration purposes only.
+    </p>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./js/home.js"></script>
+    <script src="js/lang.js"></script>
+
+</body>
+</html>
